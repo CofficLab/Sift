@@ -30,16 +30,6 @@ jobs:
         with:
           xcode-version: latest-stable
 
-      - name: Ensure Metal toolchain
-        run: |
-          set -euo pipefail
-          # mlx-swift ships .metal sources; newer Xcode installs keep the Metal
-          # toolchain as a separate downloadable component.
-          if ! xcrun -sdk macosx metal --version >/dev/null 2>&1; then
-            xcodebuild -downloadComponent MetalToolchain
-          fi
-          xcrun -sdk macosx metal --version
-
       - name: Initialize CodeQL
         uses: github/codeql-action/init@v3
         with:
@@ -50,13 +40,18 @@ jobs:
       - name: Build for analysis
         run: |
           set -euo pipefail
+          # mlx-swift ships .metal shaders, and the Metal toolchain stub cannot
+          # run under the CodeQL build tracer. Skip shader compilation: the
+          # analysis only needs the Swift/Objective-C sources.
           xcodebuild \
             -project Sift.xcodeproj \
             -scheme Sift \
             -configuration Debug \
+            -destination 'platform=macOS,arch=arm64' \
             -skipPackagePluginValidation \
             -skipMacroValidation \
             -derivedDataPath build/DerivedData \
+            EXCLUDED_SOURCE_FILE_NAMES='*.metal' \
             ARCHS=arm64 \
             ONLY_ACTIVE_ARCH=YES \
             CODE_SIGN_IDENTITY="-" \
