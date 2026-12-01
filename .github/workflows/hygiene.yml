@@ -1,0 +1,59 @@
+name: Hygiene
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tracked-files:
+    name: Tracked files & secrets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Reject generated junk in the index
+        run: |
+          set -euo pipefail
+          if git ls-files | grep -E '(^|/)\.DS_Store$|node_modules/|DerivedData/|SourcePackages/|xcuserdata/|(^|/)\.build/'; then
+            echo "::error::Generated files are tracked; remove them and rely on .gitignore."
+            exit 1
+          fi
+          echo "No generated junk tracked."
+
+      - name: Reject oversized blobs
+        run: |
+          set -euo pipefail
+          # 25 MiB ceiling keeps DMGs and videos out of git history; releases
+          # distribute binaries through GitHub Releases instead.
+          limit=$((25 * 1024 * 1024))
+          git ls-tree -r -l HEAD | awk -v limit="$limit" '$4 + 0 > limit { print $4, $5 }' | while read -r size path; do
+            echo "::error file=$path::$path is $size bytes (> $limit)."
+            failed=1
+          done
+          [[ "${failed:-0}" -eq 0 ]] || exit 1
+          echo "No oversized blobs."
+
+      - name: Reject obvious secrets
+        run: |
+          set -euo pipefail
+          patterns=(
+            'ghp_[A-Za-z0-9]{20,}'
+            'github_pat_[A-Za-z0-9_]{20,}'
+            'sk-[A-Za-z0-9]{32,}'
+            'AKIA[0-9A-Z]{16}'
+            '-----BEGIN [A-Z ]*PRIVATE KEY-----'
+          )
+          failed=0
+          for pattern in "${patterns[@]}"; do
+            if git grep -I -n -E -e "$pattern" -- . ':!*.md' ':!.github/workflows/*'; then
+              echo "::error::Possible secret matching $pattern."
+              failed=1
+            fi
+          done
+          [[ "$failed" -eq 0 ]] || exit 1
+          echo "No obvious secrets."

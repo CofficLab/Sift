@@ -17,6 +17,7 @@ features. Like its sibling apps, Sift keeps no Factory package of its own —
 
 [![CI](https://github.com/CofficLab/Sift/actions/workflows/ci.yml/badge.svg)](https://github.com/CofficLab/Sift/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/CofficLab/Sift/actions/workflows/codeql.yml/badge.svg)](https://github.com/CofficLab/Sift/actions/workflows/codeql.yml)
+[![Hygiene](https://github.com/CofficLab/Sift/actions/workflows/hygiene.yml/badge.svg)](https://github.com/CofficLab/Sift/actions/workflows/hygiene.yml)
 [![Swift](https://img.shields.io/badge/Swift-6.0+-orange.svg)](https://swift.org)
 [![macOS](https://img.shields.io/badge/macOS-14.0+-blue.svg)](https://developer.apple.com/macos/)
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
