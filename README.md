@@ -31,7 +31,8 @@ features. Like its sibling apps, Sift keeps no Factory package of its own —
 - **File handling** — double-click to enter folders or open files, reveal in
   Finder, copy path, rename, new folder, and move to Trash.
 - **Read tools** — `fs_list_directory`, `fs_file_info`, `fs_read_text` and
-  `fs_search`, all `.safe` and run in parallel.
+  `fs_search`, all `.safe` and run in parallel. `fs_reveal_in_app` navigates the
+  browser to a path you ask about.
 - **Write tools** — `fs_create_folder`, `fs_rename` and `fs_copy` (`.medium`);
   `fs_move`, `fs_write_text` and `fs_trash` (`.high`, explicit approval
   required). Writes run serially and report the resulting path.
