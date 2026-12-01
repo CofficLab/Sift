@@ -234,7 +234,7 @@ enum SiftHostManifest {
             AboutPlugin(
                 id: "com.coffic.sift.plugin.about",
                 configuration: AboutConfiguration(
-                    officialWebsiteURLString: "https://coffic.cn/sift",
+                    officialWebsiteURLString: "https://www.coffic.cn/zh-cn/products/sift",
                     privacyPolicyURLString: "https://coffic.cn/privacy",
                     termsOfServiceURLString: "https://coffic.cn/terms"
                 )
