@@ -47,7 +47,6 @@ jobs:
             -project Sift.xcodeproj \
             -scheme Sift \
             -configuration Debug \
-            -destination 'platform=macOS,arch=arm64' \
             -skipPackagePluginValidation \
             -skipMacroValidation \
             -derivedDataPath build/DerivedData \
