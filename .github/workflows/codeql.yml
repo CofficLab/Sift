@@ -20,7 +20,7 @@ jobs:
   analyze:
     name: Analyze (swift)
     runs-on: macos-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -51,6 +51,7 @@ jobs:
             -skipMacroValidation \
             -derivedDataPath build/DerivedData \
             EXCLUDED_SOURCE_FILE_NAMES='*.metal' \
+            SWIFT_COMPILATION_MODE=wholemodule \
             ARCHS=arm64 \
             ONLY_ACTIVE_ARCH=YES \
             CODE_SIGN_IDENTITY="-" \
