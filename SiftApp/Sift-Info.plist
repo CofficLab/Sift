@@ -15,7 +15,7 @@
 	<key>SUFeedURL</key>
 	<string>https://github.com/CofficLab/Sift/releases/latest/download/appcast.xml</string>
 	<key>SUPublicEDKey</key>
-	<string>Hc6SLHgS0Js7I65wiHU2VDSV2MfmMUhK9n1CejTx4Xs=</string>
+	<string>ZsgKITnsi9wx0PcQKY7it9UlvvWdXzbTq13dsU0yU6Y=</string>
 	<key>SUEnableAutomaticChecks</key>
 	<true/>
 </dict>
