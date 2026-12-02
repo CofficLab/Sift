@@ -22,6 +22,11 @@ features. Like its sibling apps, Sift keeps no Factory package of its own —
 [![macOS](https://img.shields.io/badge/macOS-14.0+-blue.svg)](https://developer.apple.com/macos/)
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
+## Download
+
+Download the latest DMG from the [Releases](https://github.com/CofficLab/Sift/releases)
+page, or grab it from the [product page](https://www.coffic.cn/zh-cn/products/sift).
+
 ## Features
 
 - **Finder-style browser** — places sidebar (Home, Desktop, Documents,
