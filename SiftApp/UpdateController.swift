@@ -7,9 +7,15 @@ import Sparkle
 final class UpdateController {
     private let controller: SPUStandardUpdaterController
 
+    /// 本地 Debug 构建使用 *.debug Bundle ID，不启动 Sparkle，
+    /// 避免开发中的 App 被正式更新包原地替换。
+    private static var allowsAppUpdates: Bool {
+        Bundle.main.bundleIdentifier?.hasSuffix(".debug") != true
+    }
+
     init() {
         controller = SPUStandardUpdaterController(
-            startingUpdater: true,
+            startingUpdater: Self.allowsAppUpdates,
             updaterDelegate: nil,
             userDriverDelegate: nil
         )
@@ -17,6 +23,7 @@ final class UpdateController {
 
     /// 「检查更新…」菜单项：用户主动触发，立即给出结果反馈。
     func checkForUpdates() {
+        guard Self.allowsAppUpdates else { return }
         controller.updater.checkForUpdates()
     }
 }
