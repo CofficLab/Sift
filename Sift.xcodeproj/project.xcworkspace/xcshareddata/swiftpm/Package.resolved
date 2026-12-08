@@ -69,8 +69,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiChat.git",
       "state" : {
-        "revision" : "8cd1620cafefa7787e3f95ef99ae6503fa23d00b",
-        "version" : "1.4.2"
+        "revision" : "9e5250a279049d15732bd4741f4c2195e04ea8c4",
+        "version" : "1.7.4"
       }
     },
     {
@@ -78,8 +78,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiFactory.git",
       "state" : {
-        "revision" : "accfdc90cbc79ad529be092d770190f0fbfb5785",
-        "version" : "1.7.10"
+        "revision" : "fa10717650fee6edc1944f7df27e820c0601825a",
+        "version" : "1.7.13"
       }
     },
     {
@@ -123,8 +123,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiKitLLM.git",
       "state" : {
-        "revision" : "b8581523b34cb5080550787a9fc71d7fc98effae",
-        "version" : "1.2.1"
+        "revision" : "31fbecddc4cb4a526868027b0129271c10d74adc",
+        "version" : "1.4.0"
       }
     },
     {
@@ -168,8 +168,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiLocalization.git",
       "state" : {
-        "revision" : "51d858eddd98e25b240685039960d8796c2aaaac",
-        "version" : "1.0.4"
+        "revision" : "4de9f5e8bec81979242d38d95fe086f83730ec7f",
+        "version" : "1.0.5"
       }
     },
     {
@@ -492,8 +492,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiProviderLLMContext.git",
       "state" : {
-        "revision" : "f7172a4594cb509a235fb62bcdcf59aadf0c7086",
-        "version" : "1.0.0"
+        "revision" : "852e72397530446a81f84367b70195710accef36",
+        "version" : "1.1.0"
       }
     },
     {
@@ -510,8 +510,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiProviderMessage.git",
       "state" : {
-        "revision" : "33ce488c2ecd8117e59b2f0f03c02146d7131ebf",
-        "version" : "1.0.2"
+        "revision" : "437ca013209cae11ba70e9dd4e8aae1c6506b0ed",
+        "version" : "1.0.3"
       }
     },
     {
@@ -591,8 +591,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lumi-softworks/LumiUI.git",
       "state" : {
-        "revision" : "a6189c4512cc9cd99a5f077a112302a4011bbdb6",
-        "version" : "1.19.4"
+        "revision" : "f06ae8927628b2887109a92be7159fe7c7e78b1d",
+        "version" : "1.22.0"
       }
     },
     {
@@ -609,8 +609,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ml-explore/mlx-swift",
       "state" : {
-        "revision" : "19601207e9a0de51e03ee6ec0c3c5f3784275075",
-        "version" : "0.32.3"
+        "revision" : "7ede4fd6d05f63305c1c0ebf4f8c1909a637c574",
+        "version" : "0.33.0"
       }
     },
     {
@@ -618,8 +618,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ml-explore/mlx-swift-lm.git",
       "state" : {
-        "revision" : "3b339ad6e3b3f44c8121ecff5131c7fd55e075e6",
-        "version" : "3.32.3"
+        "revision" : "ca661dc6885f8603e911746838b60d312439a368",
+        "version" : "3.33.0"
       }
     },
     {
@@ -672,8 +672,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-asn1.git",
       "state" : {
-        "revision" : "97fd57437fc94cfa6b62f2b8f84c50f433534e17",
-        "version" : "1.7.5"
+        "revision" : "811e7af3a1829600a9bc34e03ff70d2e849c28c7",
+        "version" : "1.7.6"
       }
     },
     {
@@ -690,8 +690,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-collections.git",
       "state" : {
-        "revision" : "88754449ab766a739610b660e117762115fabc9c",
-        "version" : "1.7.6"
+        "revision" : "1fafba0208bc3daf47ecd707fc41d2f40c4337e7",
+        "version" : "1.7.7"
       }
     },
     {
@@ -699,8 +699,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-crypto.git",
       "state" : {
-        "revision" : "da9d28d69ebe3894b18376c8f2395c2f37b8448f",
-        "version" : "4.5.2"
+        "revision" : "b0b1963823fe828065ef49c09c8c9489f43cf7be",
+        "version" : "5.2.0"
       }
     },
     {
@@ -708,8 +708,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/davbeck/swift-glob",
       "state" : {
-        "revision" : "07ba6f47d903a0b1b59f12ca70d6de9949b975d6",
-        "version" : "0.2.0"
+        "revision" : "f039a675d39ba178f710980a64dd0a142e83dcde",
+        "version" : "1.0.0"
       }
     },
     {
@@ -726,8 +726,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/huggingface/swift-jinja.git",
       "state" : {
-        "revision" : "3104efda56131c37dda52e9142f02cc2425c02e6",
-        "version" : "3.2.1"
+        "revision" : "cf4b7a9ede19e5475c211986c03fe0ac5a5b2abb",
+        "version" : "3.3.0"
       }
     },
     {
@@ -753,8 +753,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swiftlang/swift-syntax.git",
       "state" : {
-        "revision" : "79e4b74a295b6eb74a8b585e3a39d29e70c1dbd1",
-        "version" : "603.0.2"
+        "revision" : "050f1a346fbbac0ca2cfb15a95274f7bd1cf0ccf",
+        "version" : "604.0.0"
       }
     },
     {
@@ -798,8 +798,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/tree-sitter/tree-sitter",
       "state" : {
-        "revision" : "da6fe9beb4f7f67beb75914ca8e0d48ae48d6406",
-        "version" : "0.25.10"
+        "revision" : "3fb7be49145acfb07e33b61ed5689e2b6771b2e9",
+        "version" : "0.27.2"
       }
     },
     {
@@ -834,8 +834,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/alex-pinkus/tree-sitter-swift.git",
       "state" : {
-        "revision" : "31d17fe7e818a2048c808b5c6fdc2dc792f4f5b5",
-        "version" : "0.7.3-with-generated-files"
+        "revision" : "171fa3bc343233fe07f5e17205aaada33d778825",
+        "version" : "0.7.4"
       }
     },
     {
