@@ -24,109 +24,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Demana'm que reescrigui, polimenti o reestructuri el document obert."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Požádejte mě o přepsání, vylepšení nebo restrukturalizaci otevřeného dokumentu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Bed mig om at omskrive, finpudse eller omstrukturere det åbne dokument."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Ζητήστε μου να ξαναγράψω, να βελτιώσω ή να αναδιαρθρώσω το ανοιχτό έγγραφο."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Pídeme que reescriba, pula o reestructure el documento abierto."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Pyydä minua kirjoittamaan uudelleen, hiomaan tai jäsentämään avoin asiakirja."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Demandez-moi de réécrire, peaufiner ou restructurer le document ouvert."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "בקש ממני לשכתב, ללטש או לארגן מחדש את המסמך הפתוח."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "मुझसे खुले दस्तावेज़ को फिर से लिखने, निखारने या पुनर्गठित करने के लिए कहें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Zamoli me da prepišem, dotjeram ili restrukturiram otvoreni dokument."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Kérd meg, hogy írjam át, csiszoljam vagy szervezzem át a nyitott dokumentumot."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Minta saya menulis semula, menghalusi atau menyusun semula dokumen terbuka."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Be meg om å skrive om, finpusse eller omstrukturere det åpne dokumentet."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Peça-me para reescrever, aperfeiçoar ou reestruturar o documento aberto."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Cere-mi să rescriu, să șlefuiesc sau să restructurez documentul deschis."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Požiadajte ma, aby som prepísal, vylepšil alebo preusporiadal otvorený dokument."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Be mig att skriva om, finslipa eller omstrukturera det öppna dokumentet."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ask me to rewrite, polish, or restructure the open document."
+            "value": "Попросіть мене переписати, відшліфувати чи переструктурувати відкритий документ."
           }
         },
         "ar": {
@@ -256,109 +256,109 @@
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Com puc ajudar amb aquest document?"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Jak vám mohu pomoci s tímto dokumentem?"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Hvordan kan jeg hjælpe med dette dokument?"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Πώς μπορώ να βοηθήσω με αυτό το έγγραφο;"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "¿Cómo puedo ayudarte con este documento?"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Miten voin auttaa tämän asiakirjan kanssa?"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Comment puis-je vous aider avec ce document ?"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "איך אני יכול לעזור עם המסמך הזה?"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "मैं इस दस्तावेज़ में कैसे मदद कर सकता हूँ?"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Kako mogu pomoći s ovim dokumentom?"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Miben segíthetek ezzel a dokumentummal?"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Bagaimana saya boleh membantu dengan dokumen ini?"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Hvordan kan jeg hjelpe med dette dokumentet?"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Como posso ajudar com este documento?"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Cum te pot ajuta cu acest document?"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Ako vám môžem pomôcť s týmto dokumentom?"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Hur kan jag hjälpa till med det här dokumentet?"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "How can I help with this document?"
+            "value": "Чим я можу допомогти з цим документом?"
           }
         },
         "ar": {
