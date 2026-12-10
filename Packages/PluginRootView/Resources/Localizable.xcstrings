@@ -1,378 +1,702 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "Root View" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Root View"
+  "sourceLanguage": "en",
+  "strings": {
+    "Root View": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Root View"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "根视图"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "根视图"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "根视图"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "根视图"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "根视图"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "根视图"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "根视图"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "根视图"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ルートビュー"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ルートビュー"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "루트 뷰"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "루트 뷰"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vista raíz"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista raíz"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vue racine"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vue racine"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stammansicht"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stammansicht"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vista radice"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista radice"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Visualização raiz"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualização raiz"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Корневой вид"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Корневой вид"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "عرض الجذر"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عرض الجذر"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kök Görünümü"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kök Görünümü"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wortelweergave"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wortelweergave"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Widok korzenia"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widok korzenia"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chế độ xem gốc"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chế độ xem gốc"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "มุมมองราก"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "มุมมองราก"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tampilan Akar"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tampilan Akar"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista raíz"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widok korzenia"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Root View"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Root View"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista raíz"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Root View"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vue racine"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Root View"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Root View"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Root View"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Root View"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tampilan Akar"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Root View"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualização raiz"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista radice"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widok korzenia"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Root View"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Корневой вид"
           }
         }
       }
     },
-    "Select an item from the ActivityBar to get started" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Select an item from the ActivityBar to get started"
+    "Select an item from the ActivityBar to get started": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an item from the ActivityBar to get started"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "从活动栏选择一项以开始"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从活动栏选择一项以开始"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "从活动栏选择一项以开始"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从活动栏选择一项以开始"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "从活动栏选择一项以开始"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从活动栏选择一项以开始"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "从活动栏选择一项以开始"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从活动栏选择一项以开始"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ActivityBar から項目を選択して開始してください"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ActivityBar から項目を選択して開始してください"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ActivityBar에서 항목을 선택해 시작하세요"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ActivityBar에서 항목을 선택해 시작하세요"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecciona un elemento de la ActivityBar para empezar"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona un elemento de la ActivityBar para empezar"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sélectionnez un élément dans l’ActivityBar pour commencer"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionnez un élément dans l’ActivityBar pour commencer"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wähle ein Element in der ActivityBar, um zu beginnen"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle ein Element in der ActivityBar, um zu beginnen"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleziona un elemento dalla barra delle attività per iniziare"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona un elemento dalla barra delle attività per iniziare"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecione um item da ActivityBar para começar"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione um item da ActivityBar para começar"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выберите элемент на панели активности, чтобы начать"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите элемент на панели активности, чтобы начать"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "حدد عنصرًا من شريط الأنشطة للبدء"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حدد عنصرًا من شريط الأنشطة للبدء"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Başlamak için ActivityBar'dan bir öğe seçin"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başlamak için ActivityBar'dan bir öğe seçin"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecteer een item in de Activiteitenbalk om aan de slag te gaan"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecteer een item in de Activiteitenbalk om aan de slag te gaan"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aby rozpocząć, wybierz element z paska aktywności"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aby rozpocząć, wybierz element z paska aktywności"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chọn một mục từ Thanh hoạt động để bắt đầu"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn một mục từ Thanh hoạt động để bắt đầu"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลือกรายการจาก ActivityBar เพื่อเริ่มต้น"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เลือกรายการจาก ActivityBar เพื่อเริ่มต้น"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pilih item dari ActivityBar untuk memulai"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih item dari ActivityBar untuk memulai"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona un elemento de la ActivityBar para empezar"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aby rozpocząć, wybierz element z paska aktywności"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an item from the ActivityBar to get started"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an item from the ActivityBar to get started"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecciona un elemento de la ActivityBar para empezar"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an item from the ActivityBar to get started"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionnez un élément dans l’ActivityBar pour commencer"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an item from the ActivityBar to get started"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an item from the ActivityBar to get started"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an item from the ActivityBar to get started"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an item from the ActivityBar to get started"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih item dari ActivityBar untuk memulai"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an item from the ActivityBar to get started"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecione um item da ActivityBar para começar"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona un elemento dalla barra delle attività per iniziare"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aby rozpocząć, wybierz element z paska aktywności"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an item from the ActivityBar to get started"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите элемент на панели активности, чтобы начать"
           }
         }
       }
     },
-    "Welcome to Sift" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Welcome to Sift"
+    "Welcome to Sift": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Sift"
           }
         },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "欢迎使用 Sift"
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "欢迎使用 Sift"
           }
         },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "欢迎使用 Sift"
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "欢迎使用 Sift"
           }
         },
-        "zh-HK" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "欢迎使用 Sift"
+        "zh-HK": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "欢迎使用 Sift"
           }
         },
-        "zh-TW" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "欢迎使用 Sift"
+        "zh-TW": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "欢迎使用 Sift"
           }
         },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sift へようこそ"
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sift へようこそ"
           }
         },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sift에 오신 것을 환영합니다"
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sift에 오신 것을 환영합니다"
           }
         },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bienvenido a Sift"
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenido a Sift"
           }
         },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bienvenue dans Sift"
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenue dans Sift"
           }
         },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Willkommen bei Sift"
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Willkommen bei Sift"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Benvenuti a Sift"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benvenuti a Sift"
           }
         },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bem-vindo à Sift"
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bem-vindo à Sift"
           }
         },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Добро пожаловать в Sift"
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добро пожаловать в Sift"
           }
         },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مرحبا بكم في Sift"
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرحبا بكم في Sift"
           }
         },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sift'ye hoş geldiniz"
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sift'ye hoş geldiniz"
           }
         },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Welkom bij Sift"
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welkom bij Sift"
           }
         },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Witamy w Sift"
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Witamy w Sift"
           }
         },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chào mừng đến với Sift"
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chào mừng đến với Sift"
           }
         },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Welcome to Sift"
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Sift"
           }
         },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selamat datang di Sift"
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selamat datang di Sift"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenido a Sift"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Witamy w Sift"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Sift"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Sift"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenido a Sift"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Sift"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bienvenue dans Sift"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Sift"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Sift"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Sift"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Sift"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selamat datang di Sift"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Sift"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bem-vindo à Sift"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benvenuti a Sift"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Witamy w Sift"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Sift"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добро пожаловать в Sift"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }
